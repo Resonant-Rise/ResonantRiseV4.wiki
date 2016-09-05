@@ -4,7 +4,6 @@
 * Controlling
 * Modpack Utils/Basic Tools
 * Surge
-* UniDict
 
 * Updated 
 * Actually Additions
